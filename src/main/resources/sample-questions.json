@@ -1,0 +1,88 @@
+[
+  {
+    "id": "facts",
+    "name": "Sample facts",
+    "description": "A few easy questions to try the game",
+    "hasTruth": true,
+    "questions": [
+      {
+        "text": "What is the capital of Australia?",
+        "answer": "Canberra"
+      },
+      {
+        "text": "Which planet is the largest in the solar system?",
+        "answer": "Jupiter"
+      },
+      {
+        "text": "What do caterpillars turn into?",
+        "answer": "Butterflies or moths"
+      },
+      {
+        "text": "What is the chemical symbol for gold?",
+        "answer": "Au"
+      },
+      {
+        "text": "How many strings does a standard violin have?",
+        "answer": "Four"
+      },
+      {
+        "text": "What is the tallest animal?",
+        "answer": "The giraffe"
+      },
+      {
+        "text": "Which ocean is the largest?",
+        "answer": "The Pacific"
+      },
+      {
+        "text": "What do bees collect from flowers to make honey?",
+        "answer": "Nectar"
+      },
+      {
+        "text": "Who painted the Mona Lisa?",
+        "answer": "Leonardo da Vinci"
+      },
+      {
+        "text": "What is frozen water called?",
+        "answer": "Ice"
+      }
+    ]
+  },
+  {
+    "id": "friends",
+    "name": "Sample questions about your friends",
+    "description": "Questions about the people here. No right answers, just vote for the best one. Needs 3 players.",
+    "hasTruth": false,
+    "questions": [
+      {
+        "text": "What is {player}'s favourite snack?"
+      },
+      {
+        "text": "What would {player} name a boat?"
+      },
+      {
+        "text": "What is {player}'s hidden talent?"
+      },
+      {
+        "text": "What would {player} paint on a wall?"
+      },
+      {
+        "text": "What is {player}'s dream job?"
+      },
+      {
+        "text": "What would {player} cook for a king?"
+      },
+      {
+        "text": "What is {player}'s theme song?"
+      },
+      {
+        "text": "What would {player} invent?"
+      },
+      {
+        "text": "What is {player}'s perfect holiday?"
+      },
+      {
+        "text": "What would {player} teach a parrot to say?"
+      }
+    ]
+  }
+]

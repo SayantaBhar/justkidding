@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' ws: wss:">
+  <title>Kidding!</title>
+  <meta name="description" content="Make up fake answers, fool your friends and find the truth.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1><img src="favicon.svg" alt=""> Kidding!</h1>
+    <div id="sound-bar">
+      <button id="music" class="quiet" aria-label="Music">♫</button>
+      <button id="sounds" class="quiet" aria-label="Sound effects">🔊</button>
+    </div>
+    <div id="room-bar" hidden>
+      <button id="share" class="quiet">Invite friends: <strong id="room-code"></strong></button>
+      <button id="leave" class="quiet">Leave</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home">
+      <p id="home-text" class="lead">Make up fake answers, fool your friends and find the truth.</p>
+      <form id="join-form" class="card">
+        <label for="name">Your name</label>
+        <input id="name" maxlength="16" autocomplete="nickname" required>
+        <label for="code">Room code</label>
+        <input id="code" maxlength="4" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABCD">
+        <button id="join">Join room</button>
+        <button id="create" type="button" class="secondary">Create a new room</button>
+      </form>
+      <details class="card">
+        <summary>How to play</summary>
+        <ol>
+          <li>Everyone sees the same strange question and writes a fake answer.</li>
+          <li>The fakes are mixed with the real answer. Pick the one you believe.</li>
+          <li>You get 2 points for finding the truth, and 1 for everyone who falls for your fake.</li>
+        </ol>
+        <p>"About your friends" has no real answers. Vote for the one you like best. You get 1 point for every vote your answer gets.</p>
+      </details>
+    </section>
+
+    <section id="lobby" hidden>
+      <p id="lobby-hint" class="lead" role="status"></p>
+      <div id="bot" class="card" hidden>
+        <h2>🤖 Bot</h2>
+        <p class="hint">Optional. It writes fakes and votes, so you can even play alone.</p>
+        <button id="toggle-bot" class="secondary"></button>
+      </div>
+      <form id="settings" class="card">
+        <fieldset id="settings-fields">
+          <legend>Game</legend>
+          <label for="pack">Questions</label>
+          <select id="pack"></select>
+          <p id="pack-description" class="hint"></p>
+          <label for="rounds">Rounds</label>
+          <select id="rounds"><option>3</option><option>5</option><option>10</option></select>
+          <label for="seconds">Time limit</label>
+          <select id="seconds">
+            <option value="0">No limit</option>
+            <option value="90">90 seconds to write</option>
+            <option value="45">45 seconds to write</option>
+          </select>
+        </fieldset>
+      </form>
+      <button id="start">Start</button>
+      <div id="face-card" class="card">
+        <h2>😝 Your "fooled you" face</h2>
+        <p class="hint">Optional. Everyone who falls for your fake gets to see it. It is deleted when you leave.</p>
+        <img id="face-preview" alt="Your photo" hidden>
+        <div class="buttons">
+          <label class="button"><span id="face-label"></span><input id="face-file" type="file" accept="image/*"></label>
+          <button id="remove-face" class="secondary">Remove</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="game" hidden>
+      <p class="progress"><span id="round"></span><span id="timer" role="timer"></span></p>
+      <h2 id="question" tabindex="-1"></h2>
+
+      <form id="answer-form" class="card" hidden>
+        <label for="answer" id="answer-label"></label>
+        <input id="answer" maxlength="100" autocomplete="off" required>
+        <button id="submit-answer"></button>
+      </form>
+
+      <p id="instruction" class="lead" role="status"></p>
+      <ul id="options"></ul>
+      <button id="advance" hidden></button>
+    </section>
+
+    <section id="finished" hidden>
+      <h2 id="winner" tabindex="-1"></h2>
+      <ol id="podium"></ol>
+      <button id="again">Play again</button>
+      <p id="finished-hint" class="hint">Waiting for the host to start again.</p>
+    </section>
+
+    <section id="players" hidden>
+      <div id="table">
+        <div id="lamp"></div>
+        <div id="table-top"></div>
+        <ul id="seats"></ul>
+        <div id="shade"></div>
+        <div id="table-card" aria-hidden="true" hidden></div>
+        <p id="table-text" tabindex="-1"><strong></strong><span></span></p>
+      </div>
+      <ol id="player-list" class="card" aria-label="Scores"></ol>
+    </section>
+  </main>
+
+  <p id="announcement" class="hidden-text" role="status"></p>
+  <div id="splash" aria-hidden="true" hidden><span></span><strong></strong></div>
+  <p id="connection" role="status" hidden>Connecting…</p>
+  <p id="toast" role="alert" hidden></p>
+  <noscript>This game needs JavaScript.</noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+.git
+.github
+.idea
+target
+**/*questions*.json
+!src/main/resources/sample-questions.json

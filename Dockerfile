@@ -1,0 +1,14 @@
+FROM maven:3.9-eclipse-temurin-21 AS build
+WORKDIR /build
+COPY pom.xml .
+RUN mvn -q dependency:go-offline
+COPY src src
+RUN mvn -q package -DskipTests
+
+FROM eclipse-temurin:21-jre
+WORKDIR /app
+COPY --from=build /build/target/kidding.jar .
+# Render only lets group 1000 read secret files.
+USER nobody:1000
+EXPOSE 8080
+CMD ["java", "-jar", "kidding.jar"]
