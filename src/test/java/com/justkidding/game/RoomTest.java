@@ -1,4 +1,4 @@
-package com.kidding.game;
+package com.justkidding.game;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;

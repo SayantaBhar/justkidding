@@ -1,6 +1,6 @@
-package com.kidding.web;
+package com.justkidding.web;
 
-import com.kidding.game.GameException;
+import com.justkidding.game.GameException;
 import java.io.IOException;
 import java.io.InputStream;
 import java.time.Duration;

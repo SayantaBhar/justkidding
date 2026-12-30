@@ -1,4 +1,4 @@
-package com.kidding.game;
+package com.justkidding.game;
 
 import java.util.List;
 

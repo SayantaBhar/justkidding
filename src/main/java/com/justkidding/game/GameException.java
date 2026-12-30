@@ -1,4 +1,4 @@
-package com.kidding.game;
+package com.justkidding.game;
 
 /** An action was refused. The message is shown to the player. */
 public class GameException extends RuntimeException {

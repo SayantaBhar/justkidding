@@ -1,4 +1,4 @@
-package com.kidding;
+package com.justkidding;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -6,8 +6,8 @@ import org.springframework.scheduling.annotation.EnableScheduling;
 
 @SpringBootApplication
 @EnableScheduling
-public class KiddingApplication {
+public class JustKiddingApplication {
     public static void main(String[] args) {
-        SpringApplication.run(KiddingApplication.class, args);
+        SpringApplication.run(JustKiddingApplication.class, args);
     }
 }

@@ -1,6 +1,6 @@
-package com.kidding.web;
+package com.justkidding.web;
 
-import com.kidding.game.RoomView;
+import com.justkidding.game.RoomView;
 import java.util.List;
 
 /** Every message to a browser, which tells them apart by the type. */

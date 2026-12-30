@@ -1,4 +1,4 @@
-package com.kidding.game;
+package com.justkidding.game;
 
 /** A seat in a room. Only {@link Room} changes it. */
 public final class Player {

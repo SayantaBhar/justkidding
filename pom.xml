@@ -11,8 +11,8 @@
     <relativePath/>
   </parent>
 
-  <groupId>com.kidding</groupId>
-  <artifactId>kidding</artifactId>
+  <groupId>com.justkidding</groupId>
+  <artifactId>justkidding</artifactId>
   <version>1.0.0</version>
   <description>Multiplayer party game of fake answers for the browser</description>
 
@@ -37,7 +37,7 @@
   </dependencies>
 
   <build>
-    <finalName>kidding</finalName>
+    <finalName>justkidding</finalName>
     <plugins>
       <plugin>
         <groupId>org.springframework.boot</groupId>

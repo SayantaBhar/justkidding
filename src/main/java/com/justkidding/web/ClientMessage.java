@@ -1,7 +1,7 @@
-package com.kidding.web;
+package com.justkidding.web;
 
-import com.kidding.game.Phase;
-import com.kidding.game.Settings;
+import com.justkidding.game.Phase;
+import com.justkidding.game.Settings;
 
 /** Every message from a browser. Which fields are set depends on the type. */
 record ClientMessage(

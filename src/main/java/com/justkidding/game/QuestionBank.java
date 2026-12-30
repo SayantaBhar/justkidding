@@ -1,4 +1,4 @@
-package com.kidding.game;
+package com.justkidding.game;
 
 import java.io.IOException;
 import java.io.InputStream;
@@ -18,7 +18,7 @@ import tools.jackson.databind.json.JsonMapper;
 public class QuestionBank {
     private final List<Pack> packs;
 
-    public QuestionBank(JsonMapper mapper, @Value("${kidding.questions-file:}") String file) throws IOException {
+    public QuestionBank(JsonMapper mapper, @Value("${justkidding.questions-file:}") String file) throws IOException {
         Resource source = file.isBlank() ? new ClassPathResource("sample-questions.json") : new FileSystemResource(file);
         try (InputStream in = source.getInputStream()) {
             packs = List.copyOf(mapper.readValue(in, new TypeReference<List<Pack>>() {}));

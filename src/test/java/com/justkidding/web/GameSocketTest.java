@@ -1,4 +1,4 @@
-package com.kidding.web;
+package com.justkidding.web;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
@@ -23,7 +23,7 @@ import tools.jackson.databind.JsonNode;
 import tools.jackson.databind.json.JsonMapper;
 
 /** Runs the real server, with the sample questions. */
-@SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT, properties = "kidding.questions-file=")
+@SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT, properties = "justkidding.questions-file=")
 class GameSocketTest {
     @Value("${local.server.port}")
     private int port;
@@ -168,6 +168,6 @@ class GameSocketTest {
             HttpRequest.newBuilder(URI.create("http://localhost:" + port + "/")).build(), HttpResponse.BodyHandlers.ofString());
         assertThat(response.statusCode()).isEqualTo(200);
         assertThat(response.headers().firstValue("Cache-Control")).contains("no-cache");
-        assertThat(response.body()).contains("<title>Kidding!</title>");
+        assertThat(response.body()).contains("<title>Just Kidding!</title>");
     }
 }

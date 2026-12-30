@@ -1,4 +1,4 @@
-# Kidding!
+# Just Kidding!
 
 A party game of fake answers, played in the browser. Everyone gets the same
 strange question and makes up an answer. The fakes are mixed with the real answer,
@@ -22,10 +22,10 @@ You need Java 21.
 
 ```sh
 ./mvnw spring-boot:run    # http://localhost:8080
-./mvnw verify             # run the tests and build target/kidding.jar
+./mvnw verify             # run the tests and build target/justkidding.jar
 ```
 
-Or with Docker: `docker build -t kidding . && docker run -p 8080:8080 kidding`.
+Or with Docker: `docker build -t justkidding . && docker run -p 8080:8080 justkidding`.
 
 Set the `PORT` environment variable to use another port. To let phones on the same
 Wi-Fi join, open the game at your computer's IP address instead of `localhost`
@@ -59,10 +59,10 @@ On Render, add `questions.json` as a secret file and set `QUESTIONS_FILE` to
 
 | File | What it does |
 | --- | --- |
-| [`game/Room.java`](src/main/java/com/kidding/game/Room.java) | The players and rules of a game |
-| [`game/QuestionBank.java`](src/main/java/com/kidding/game/QuestionBank.java) | Loads and checks the questions |
-| [`web/GameSocketHandler.java`](src/main/java/com/kidding/web/GameSocketHandler.java) | Connects browsers to rooms |
-| [`game/Bots.java`](src/main/java/com/kidding/game/Bots.java) | What bots are called and write |
+| [`game/Room.java`](src/main/java/com/justkidding/game/Room.java) | The players and rules of a game |
+| [`game/QuestionBank.java`](src/main/java/com/justkidding/game/QuestionBank.java) | Loads and checks the questions |
+| [`web/GameSocketHandler.java`](src/main/java/com/justkidding/web/GameSocketHandler.java) | Connects browsers to rooms |
+| [`game/Bots.java`](src/main/java/com/justkidding/game/Bots.java) | What bots are called and write |
 | [`static/app.js`](src/main/resources/static/app.js) | Draws the page and handles input |
 | [`static/table.js`](src/main/resources/static/table.js) | The table, the people around it and the card in the middle |
 | [`static/sound.js`](src/main/resources/static/sound.js) | Makes the music and sound effects |

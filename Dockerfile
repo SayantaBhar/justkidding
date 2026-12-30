@@ -7,8 +7,8 @@ RUN mvn -q package -DskipTests
 
 FROM eclipse-temurin:21-jre
 WORKDIR /app
-COPY --from=build /build/target/kidding.jar .
+COPY --from=build /build/target/justkidding.jar .
 # Render only lets group 1000 read secret files.
 USER nobody:1000
 EXPOSE 8080
-CMD ["java", "-jar", "kidding.jar"]
+CMD ["java", "-jar", "justkidding.jar"]

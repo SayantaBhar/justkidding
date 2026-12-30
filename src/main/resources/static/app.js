@@ -3,8 +3,8 @@ import { confetti, hideSplash, splash } from './effects.js'
 import { enable, music, play, unlock } from './sound.js'
 import { addTokens, avatar, clearTable, darken, faceUrl, lookAt, react, renderTable, showCard, shuffle, stamp } from './table.js'
 
-const NAME_KEY = 'kidding.name'
-const SESSION_KEY = 'kidding.session'
+const NAME_KEY = 'justkidding.name'
+const SESSION_KEY = 'justkidding.session'
 const PING_INTERVAL = 25000
 const REPLY_LIMIT = 10000
 const RETRY_DELAY = 1500
@@ -600,7 +600,7 @@ $('leave').addEventListener('click', () => {
 $('share').addEventListener('click', async () => {
   const url = window.location.href
   try {
-    if (navigator.share) return await navigator.share({ title: 'Kidding!', text: 'Join my game of Kidding! Make up fake answers and fool your friends.', url })
+    if (navigator.share) return await navigator.share({ title: 'Just Kidding!', text: 'Join my game of Just Kidding! Make up fake answers and fool your friends.', url })
     await navigator.clipboard.writeText(url)
     toast('Invite link copied. Send it to your friends.')
   } catch (e) {
@@ -685,10 +685,10 @@ for (const kind of ['music', 'sounds']) {
   }
   $(kind).addEventListener('click', () => {
     const on = $(kind).getAttribute('aria-pressed') !== 'true'
-    save('localStorage', `kidding.${kind}`, on)
+    save('localStorage', `justkidding.${kind}`, on)
     show(on)
   })
-  show(load('localStorage', `kidding.${kind}`) ?? true)
+  show(load('localStorage', `justkidding.${kind}`) ?? true)
 }
 
 document.addEventListener('visibilitychange', () => { if (!document.hidden) checkConnection() })

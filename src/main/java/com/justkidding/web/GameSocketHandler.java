@@ -1,9 +1,9 @@
-package com.kidding.web;
+package com.justkidding.web;
 
-import com.kidding.game.GameException;
-import com.kidding.game.Player;
-import com.kidding.game.QuestionBank;
-import com.kidding.game.Room;
+import com.justkidding.game.GameException;
+import com.justkidding.game.Player;
+import com.justkidding.game.QuestionBank;
+import com.justkidding.game.Room;
 import java.io.IOException;
 import java.security.SecureRandom;
 import java.util.List;

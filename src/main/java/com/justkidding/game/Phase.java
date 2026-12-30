@@ -1,3 +1,3 @@
-package com.kidding.game;
+package com.justkidding.game;
 
 public enum Phase { LOBBY, WRITING, VOTING, REVEAL, FINISHED }
