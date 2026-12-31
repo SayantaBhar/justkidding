@@ -62,6 +62,7 @@ On Render, add `questions.json` as a secret file and set `QUESTIONS_FILE` to
 | [`game/Room.java`](src/main/java/com/justkidding/game/Room.java) | The players and rules of a game |
 | [`game/QuestionBank.java`](src/main/java/com/justkidding/game/QuestionBank.java) | Loads and checks the questions |
 | [`web/GameSocketHandler.java`](src/main/java/com/justkidding/web/GameSocketHandler.java) | Connects browsers to rooms |
+| [`web/PageController.java`](src/main/java/com/justkidding/web/PageController.java) | Serves the page, with its address for link previews |
 | [`game/Bots.java`](src/main/java/com/justkidding/game/Bots.java) | What bots are called and write |
 | [`static/app.js`](src/main/resources/static/app.js) | Draws the page and handles input |
 | [`static/table.js`](src/main/resources/static/table.js) | The table, the people around it and the card in the middle |

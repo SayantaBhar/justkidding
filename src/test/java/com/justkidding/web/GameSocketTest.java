@@ -170,4 +170,17 @@ class GameSocketTest {
         assertThat(response.headers().firstValue("Cache-Control")).contains("no-cache");
         assertThat(response.body()).contains("<title>Just Kidding!</title>");
     }
+
+    @Test
+    void hasALinkPreviewBehindAProxy() throws Exception {
+        HttpResponse<String> page = HttpClient.newHttpClient().send(
+            HttpRequest.newBuilder(URI.create("http://localhost:" + port + "/"))
+                .header("X-Forwarded-Proto", "https").header("X-Forwarded-Host", "game.example").header("X-Forwarded-Port", "443")
+                .build(), HttpResponse.BodyHandlers.ofString());
+        assertThat(page.body()).contains("content=\"https://game.example/preview.png\"");
+
+        HttpResponse<byte[]> image = request("GET", "/preview.png", "", new byte[0]);
+        assertThat(image.statusCode()).isEqualTo(200);
+        assertThat(image.headers().firstValue("Content-Type")).contains("image/png");
+    }
 }
